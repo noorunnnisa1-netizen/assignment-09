@@ -1,0 +1,36 @@
+body{
+    background-color: rgb(18, 119, 177);
+    text-align: center;
+}
+input{
+    width: 270px;
+    height: 30px;
+}
+textarea{
+    width: 270px;
+    height: 50;
+}
+button{
+    background-color: rgb(27, 131, 195);
+    width: 275px;
+    height: 30px;
+}
+h1{
+    font-size: 40px;
+}
+select{
+    width: 277px;
+    height: 45px;
+}
+.container{
+    border: 1px solid;
+    width: 350px;
+    background: white;
+    border-radius: 5px;
+    padding: 20px;
+    margin-left: 430px;
+    margin-top: 50px;
+   position: fixed; 
+}
+
+
